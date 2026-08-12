@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liwin Davis — Digital Marketer, Photographer & Videographer | Thrissur, Kerala</title>
+<meta name="description" content="Liwin Davis is a professional digital marketer, photographer, and videographer based in Thrissur, Kerala, specializing in SEO, social media marketing, brand storytelling, and performance analytics.">
+<meta name="theme-color" content="#0e1116">
+
+<!-- Fonts loaded from Google Fonts CDN -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* =========================================================
+     TOKENS
+     Concept: "Negative & Light Table" — dark ink sections read
+     like a film negative, warm paper sections read like a light
+     table a photographer edits on. A single red accent (#e63946)
+     carries every highlight, label, and graph line.
+     ========================================================= */
+  :root{
+    --ink:        #0e1116;
+    --ink-soft:   #161b22;
+    --paper:      #f5f1e8;
+    --paper-dim:  #ece6d8;
+    --accent:        #e63946;
+    --accent-dim:    #b3222e;
+    --accent-bright: #f16470;
+    --accent-soft:   #d94a56;
+    --ink-text:   #f5f1e8;
+    --ink-muted:  #96a0ad;
+    --paper-text: #171410;
+    --paper-muted:#6b6455;
+    --line-on-ink:   rgba(245,241,232,0.14);
+    --line-on-paper: rgba(23,20,16,0.14);
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --container: 1180px;
+    --edge: clamp(20px, 5vw, 64px);
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--ink-text);
+    font-family:var(--font-body);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  img,svg{ display:block; max-width:100%; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; margin:0; padding:0; }
+  h1,h2,h3,h4,p{ margin:0; }
+  button{ font:inherit; color:inherit; background:none; border:none; cursor:pointer; }
+  input,textarea{ font:inherit; color:inherit; }
+
+  :focus-visible{
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .skip-link{
+    position:absolute; left:-999px; top:auto;
+    background:var(--accent); color:var(--ink); padding:12px 18px;
+    font-family:var(--font-mono); font-size:13px; z-index:999; border-radius:4px;
+  }
+  .skip-link:focus{ left:16px; top:16px; }
+
+  .wrap{
+    max-width:var(--container);
+    margin:0 auto;
+    padding-left:var(--edge);
+    padding-right:var(--edge);
+  }
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--accent);
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px;
+    background:var(--accent);
+    display:inline-block;
+  }
+
+  section{ position:relative; }
+
+  /* =========================================================
+     NAV
+     ========================================================= */
+  .site-nav{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(14,17,22,0.72);
+    backdrop-filter:blur(14px) saturate(140%);
+    -webkit-backdrop-filter:blur(14px) saturate(140%);
+    border-bottom:1px solid var(--line-on-ink);
+  }
+  .site-nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:74px;
+  }
+  .nav-logo{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:20px;
+    letter-spacing:0.01em;
+    color:var(--ink-text);
+  }
+  .nav-logo span{ color:var(--accent); }
+
+  .nav-links{
+    display:flex; align-items:center; gap:34px;
+  }
+  .nav-links a{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    transition:color .2s ease;
+    position:relative;
+    padding:4px 0;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{ color:var(--ink-text); }
+  .nav-links a::after{
+    content:""; position:absolute; left:0; right:0; bottom:-2px; height:1px;
+    background:var(--accent); transform:scaleX(0); transform-origin:left;
+    transition:transform .25s ease;
+  }
+  .nav-links a:hover::after{ transform:scaleX(1); }
+
+  .nav-cta{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    border:1px solid var(--line-on-ink);
+    padding:10px 16px;
+    border-radius:999px;
+    color:var(--ink-text);
+    transition:border-color .2s ease, background .2s ease;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{ border-color:var(--accent); background:rgba(232,163,61,0.08); }
+
+  .nav-toggle{
+    display:none;
+    width:38px; height:38px;
+    border:1px solid var(--line-on-ink);
+    border-radius:8px;
+    position:relative;
+  }
+  .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after{
+    content:""; position:absolute; left:9px; right:9px; height:1.5px; background:var(--ink-text);
+    transition: transform .25s ease, opacity .2s ease, top .25s ease;
+  }
+  .nav-toggle span{ top:18px; }
+  .nav-toggle span::before{ top:-6px; }
+  .nav-toggle span::after{ top:6px; }
+  .nav-toggle[aria-expanded="true"] span{ background:transparent; }
+  .nav-toggle[aria-expanded="true"] span::before{ transform:rotate(45deg); top:0; }
+  .nav-toggle[aria-expanded="true"] span::after{ transform:rotate(-45deg); top:0; }
+
+  /* =========================================================
+     HERO
+     ========================================================= */
+  .hero{
+    padding:232px 0 168px;
+    background:
+      radial-gradient(ellipse 70% 60% at 82% 8%, rgba(230,57,70,0.12), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 5% 95%, rgba(179,34,46,0.16), transparent 60%),
+      var(--ink);
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:48px;
+    align-items:center;
+  }
+  .hero-kicker{ margin-bottom:34px; }
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:clamp(64px, 12vw, 168px);
+    line-height:0.88;
+    letter-spacing:-0.03em;
+    color:var(--ink-text);
+    margin:0 0 30px;
+  }
+  .hero h1 em{
+    display:block;
+    font-style:normal;
+    font-weight:700;
+    color:var(--accent);
+    -webkit-text-stroke:0;
+  }
+  .hero-role{
+    margin-top:26px;
+    font-family:var(--font-mono);
+    font-size:14px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--accent-bright);
+  }
+  .hero p.lede{
+    margin-top:30px;
+    max-width:48ch;
+    font-size:17px;
+    line-height:1.65;
+    color:var(--ink-muted);
+  }
+  .hero-actions{
+    margin-top:44px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:16px;
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:var(--font-mono);
+    font-size:13px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    padding:15px 26px;
+    border-radius:999px;
+    transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+  }
+  .btn-primary{
+    background:var(--accent);
+    color:var(--ink);
+  }
+  .btn-primary:hover{ transform:translateY(-2px); background:#f2b357; }
+  .btn-ghost{
+    border:1px solid var(--line-on-ink);
+    color:var(--ink-text);
+  }
+  .btn-ghost:hover{ border-color:var(--ink-text); transform:translateY(-2px); }
+  .btn svg{ width:14px; height:14px; }
+
+  .hero-caption{
+    margin-top:24px;
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    color:var(--ink-muted);
+    letter-spacing:0.02em;
+  }
+  .hero-caption strong{ color:var(--ink-text); font-weight:500; }
+
+  /* signature visual: aperture ring fused with a rising analytics line */
+  .hero-visual{
+    position:relative;
+    aspect-ratio:1/1;
+    max-width:440px;
+    margin:0 auto;
+  }
+  .hero-visual svg{ width:100%; height:100%; }
+  .aperture-blade{
+    fill:none;
+    stroke:var(--line-on-ink);
+    stroke-width:1;
+  }
+  .aperture-ring{
+    fill:none;
+    stroke:var(--accent-dim);
+    stroke-width:1;
+    stroke-dasharray:2 6;
+    transform-origin:center;
+    animation:spin 40s linear infinite;
+  }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .graph-line{
+    fill:none;
+    stroke:var(--accent-bright);
+    stroke-width:2.5;
+    stroke-linecap:round;
+    stroke-dasharray:400;
+    stroke-dashoffset:400;
+    animation:draw 2.2s ease forwards .4s;
+  }
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  .graph-dot{
+    fill:var(--accent);
+    opacity:0;
+    animation:pop .4s ease forwards 2.4s;
+  }
+  @keyframes pop{ to{ opacity:1; } }
+  .hero-visual-label{
+    position:absolute; bottom:-6px; left:50%; transform:translateX(-50%);
+    font-family:var(--font-mono); font-size:11px; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--ink-muted); white-space:nowrap;
+  }
+
+  /* =========================================================
+     MARQUEE
+     ========================================================= */
+  .marquee{
+    border-top:1px solid var(--line-on-ink);
+    border-bottom:1px solid var(--line-on-ink);
+    background:var(--ink-soft);
+    overflow:hidden;
+    padding:20px 0;
+  }
+  .marquee-track{
+    display:flex;
+    width:max-content;
+    animation:scroll-left 32s linear infinite;
+    gap:0;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .marquee-track{ animation:none; }
+  }
+  @keyframes scroll-left{
+    from{ transform:translateX(0); }
+    to{ transform:translateX(-50%); }
+  }
+  .marquee-item{
+    display:flex; align-items:center; gap:28px;
+    padding:0 28px;
+    font-family:var(--font-mono);
+    font-size:14px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    white-space:nowrap;
+  }
+  .marquee-item .dot{ color:var(--accent); font-size:10px; }
+
+  /* =========================================================
+     SECTION SHELL
+     ========================================================= */
+  .section{ padding:120px 0; }
+  .section-on-paper{ background:var(--paper); color:var(--paper-text); }
+  .section-on-paper .eyebrow{ color:var(--accent-dim); }
+  .section-on-paper .eyebrow::before{ background:var(--accent-dim); }
+
+  .section-head{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:40px;
+    align-items:end;
+    margin-bottom:64px;
+  }
+  .section-head h2{
+    margin-top:16px;
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:clamp(32px, 4.4vw, 52px);
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+  .section-head .head-note{
+    font-size:16px;
+    line-height:1.65;
+    color:var(--ink-muted);
+    padding-bottom:6px;
+  }
+  .section-on-paper .head-note{ color:var(--paper-muted); }
+
+  [data-reveal]{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .7s ease, transform .7s ease;
+  }
+  [data-reveal].in-view{ opacity:1; transform:translateY(0); }
+
+  /* =========================================================
+     ABOUT
+     ========================================================= */
+  .about-body{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:64px;
+  }
+  .about-copy p{
+    font-size:18px;
+    line-height:1.75;
+    color:var(--ink-muted);
+    margin-bottom:20px;
+    max-width:56ch;
+  }
+  .about-copy p strong{ color:var(--ink-text); font-weight:600; }
+
+  .fact-list{
+    display:flex;
+    flex-direction:column;
+    border-top:1px solid var(--line-on-ink);
+  }
+  .fact-item{
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:20px;
+    padding:20px 0;
+    border-bottom:1px solid var(--line-on-ink);
+  }
+  .fact-item dt{
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--accent-bright);
+    padding-top:2px;
+  }
+  .fact-item dd{
+    margin:0;
+    font-size:15.5px;
+    color:var(--ink-text);
+    line-height:1.5;
+  }
+
+  /* =========================================================
+     SERVICES
+     ========================================================= */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--line-on-paper);
+    border:1px solid var(--line-on-paper);
+  }
+  .service-card{
+    background:var(--paper);
+    padding:38px 32px;
+    display:flex;
+    flex-direction:column;
+    min-height:270px;
+    position:relative;
+    transition:background .25s ease, transform .3s ease, box-shadow .3s ease;
+  }
+  .service-card:hover{
+    background:var(--paper-dim);
+    transform:translateY(-8px);
+    box-shadow:0 24px 44px -16px rgba(23,20,16,0.28);
+    z-index:1;
+  }
+  .service-num{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--accent-dim);
+    letter-spacing:0.06em;
+  }
+  .service-card h3{
+    margin-top:28px;
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:24px;
+    letter-spacing:-0.01em;
+  }
+  .service-tags{
+    margin-top:auto;
+    padding-top:22px;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  .service-tags span{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    color:var(--paper-muted);
+  }
+  .service-tags span::before{
+    content:"— ";
+    color:var(--accent-soft);
+  }
+
+  /* =========================================================
+     APPROACH
+     ========================================================= */
+  .approach-list{
+    display:flex;
+    flex-direction:column;
+  }
+  .approach-item{
+    display:grid;
+    grid-template-columns:90px 1fr;
+    gap:32px;
+    padding:34px 0;
+    border-top:1px solid var(--line-on-ink);
+    align-items:start;
+  }
+  .approach-item:last-child{ border-bottom:1px solid var(--line-on-ink); }
+  .approach-num{
+    font-family:var(--font-mono);
+    font-size:15px;
+    color:var(--accent);
+    padding-top:6px;
+  }
+  .approach-item h3{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:26px;
+    margin-bottom:10px;
+  }
+  .approach-item p{
+    max-width:60ch;
+    color:var(--ink-muted);
+    font-size:16px;
+    line-height:1.65;
+  }
+
+  /* =========================================================
+     EXPERIENCE
+     ========================================================= */
+  .exp-list{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  .exp-item{
+    background:var(--paper);
+    border:1px solid var(--line-on-paper);
+    padding:34px;
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:30px;
+  }
+  .exp-item + .exp-item{ margin-top:-1px; }
+  .exp-tag{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent-soft);
+  }
+  .exp-item h3{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:23px;
+    margin-top:10px;
+    letter-spacing:-0.005em;
+  }
+  .exp-org{
+    font-family:var(--font-mono);
+    font-size:13px;
+    color:var(--paper-muted);
+    margin-top:6px;
+  }
+  .exp-desc{
+    font-size:15.5px;
+    line-height:1.7;
+    color:#3a352c;
+  }
+
+  /* =========================================================
+     SKILLS
+     ========================================================= */
+  .skills-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:44px;
+  }
+  .skill-group h3{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--accent);
+    padding-bottom:18px;
+    border-bottom:1px solid var(--line-on-ink);
+    margin-bottom:20px;
+  }
+  .pill-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .pill{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    padding:9px 14px;
+    border:1px solid var(--line-on-ink);
+    border-radius:999px;
+    color:var(--ink-text);
+  }
+
+  /* =========================================================
+     CONTACT
+     ========================================================= */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+  }
+  .contact-intro h2{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:clamp(36px, 5vw, 58px);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+  }
+  .contact-intro p{
+    margin-top:22px;
+    font-size:17px;
+    line-height:1.7;
+    color:var(--ink-muted);
+    max-width:48ch;
+  }
+  .contact-direct{
+    margin-top:36px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .contact-direct a{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    font-family:var(--font-mono);
+    font-size:14.5px;
+    color:var(--ink-text);
+    width:fit-content;
+    padding-bottom:3px;
+    border-bottom:1px solid var(--line-on-ink);
+    transition:border-color .2s ease, color .2s ease;
+  }
+  .contact-direct a:hover{ border-color:var(--accent); color:var(--accent); }
+  .contact-direct svg{ width:16px; height:16px; flex-shrink:0; }
+
+  .form-field{ margin-bottom:22px; }
+  .form-field label{
+    display:block;
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    margin-bottom:10px;
+  }
+  .form-field input, .form-field textarea{
+    width:100%;
+    background:transparent;
+    border:none;
+    border-bottom:1px solid var(--line-on-ink);
+    padding:12px 2px;
+    font-size:16px;
+    color:var(--ink-text);
+    transition:border-color .2s ease;
+    resize:vertical;
+  }
+  .form-field input::placeholder, .form-field textarea::placeholder{ color:#54606e; }
+  .form-field input:focus, .form-field textarea:focus{
+    outline:none;
+    border-color:var(--accent);
+  }
+  .form-note{
+    margin-top:16px;
+    font-size:12.5px;
+    color:var(--ink-muted);
+    font-family:var(--font-mono);
+  }
+  .form-note.success{ color:var(--accent-bright); }
+
+  /* =========================================================
+     FOOTER
+     ========================================================= */
+  .site-footer{
+    background:var(--ink-soft);
+    padding:96px 0 32px;
+    border-top:1px solid var(--line-on-ink);
+  }
+  .footer-top{
+    display:grid;
+    grid-template-columns:1.4fr 0.6fr 0.6fr;
+    gap:48px;
+    padding-bottom:64px;
+  }
+  .footer-top h2{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:clamp(30px, 4vw, 44px);
+    line-height:1.1;
+    letter-spacing:-0.01em;
+    max-width:14ch;
+  }
+  .footer-col h4{
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:20px;
+  }
+  .footer-col ul{ display:flex; flex-direction:column; gap:12px; }
+  .footer-col a{
+    font-size:15px;
+    color:var(--ink-muted);
+    transition:color .2s ease;
+  }
+  .footer-col a:hover{ color:var(--ink-text); }
+
+  .footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:28px;
+    border-top:1px solid var(--line-on-ink);
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  .footer-word{
+    font-family:var(--font-display);
+    font-size:15px;
+    color:var(--ink-muted);
+  }
+  .footer-copy{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--ink-muted);
+  }
+  .footer-social{
+    display:flex;
+    gap:18px;
+  }
+  .footer-social a{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    border-bottom:1px solid transparent;
+  }
+  .footer-social a:hover{ color:var(--ink-text); border-color:var(--accent); }
+
+  /* =========================================================
+     RESPONSIVE
+     ========================================================= */
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-visual{ order:-1; max-width:280px; margin-bottom:10px; }
+    .hero{ padding:180px 0 120px; }
+    .section-head{ grid-template-columns:1fr; gap:16px; }
+    .about-body{ grid-template-columns:1fr; gap:40px; }
+    .services-grid{ grid-template-columns:repeat(2, 1fr); }
+    .skills-grid{ grid-template-columns:1fr 1fr; }
+    .contact-grid{ grid-template-columns:1fr; gap:56px; }
+    .footer-top{ grid-template-columns:1fr 1fr; }
+    .footer-top h2{ grid-column:1 / -1; max-width:none; }
+    .exp-item{ grid-template-columns:1fr; gap:14px; }
+  }
+
+  @media (max-width: 768px){
+    .nav-links{
+      position:fixed; top:74px; left:0; right:0; bottom:0;
+      background:var(--ink);
+      flex-direction:column;
+      align-items:flex-start;
+      justify-content:flex-start;
+      padding:36px var(--edge);
+      gap:26px;
+      transform:translateX(100%);
+      transition:transform .3s ease;
+    }
+    .nav-links.open{ transform:translateX(0); }
+    .nav-links a{ font-size:16px; }
+    .nav-cta{ display:none; }
+    .nav-links .nav-cta-mobile{
+      display:inline-flex;
+      margin-top:12px;
+      border:1px solid var(--line-on-ink);
+      padding:12px 20px;
+      border-radius:999px;
+      color:var(--ink-text);
+    }
+    .nav-toggle{ display:block; }
+
+    .services-grid{ grid-template-columns:1fr; }
+    .skills-grid{ grid-template-columns:1fr; }
+    .footer-top{ grid-template-columns:1fr; gap:36px; }
+    .footer-bottom{ flex-direction:column; align-items:flex-start; }
+    .section{ padding:88px 0; }
+    .approach-item{ grid-template-columns:56px 1fr; gap:20px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============================= NAV ============================= -->
+<header class="site-nav">
+  <div class="wrap">
+    <a href="#top" class="nav-logo">LIWIN<span>.</span>DAVIS</a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="mailto:liwindavisthattil@gmail.com" class="nav-cta-mobile">Email Me</a>
+    </nav>
+    <a href="mailto:liwindavisthattil@gmail.com" class="nav-cta">Email Me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-kicker eyebrow">Digital Marketing · Photography · Videography</div>
+        <h1>LIWIN<br><em>DAVIS</em></h1>
+        <div class="hero-role">Professional Digital Marketer — Thrissur, Kerala</div>
+        <p class="lede">I build digital brands that perform and tell stories that stick. My work lives in the space between data-driven marketing and creative direction — campaigns backed by analytics, visuals shaped by a photographer's eye.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Work with me</a>
+          <a href="#services" class="btn btn-ghost">
+            See what I do
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <p class="hero-caption">Trained through an advanced digital marketing program with international exposure at <strong>EPIC Ventures, Dubai</strong>.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <circle class="aperture-ring" cx="200" cy="200" r="180"/>
+          <g class="aperture-blade">
+            <polygon points="200,60 260,120 200,180 140,120"/>
+            <polygon points="200,340 260,280 200,220 140,280"/>
+            <polygon points="60,200 120,260 180,200 120,140"/>
+            <polygon points="340,200 280,260 220,200 280,140"/>
+          </g>
+          <circle class="aperture-blade" cx="200" cy="200" r="120"/>
+          <path class="graph-line" d="M110 250 L155 220 L190 245 L235 165 L275 190 L300 130"/>
+          <circle class="graph-dot" cx="300" cy="130" r="6"/>
+        </svg>
+        <div class="hero-visual-label">Strategy in focus</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= MARQUEE ============================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="dot">●</span> SEO</div>
+      <div class="marquee-item"><span class="dot">●</span> Social Media Marketing</div>
+      <div class="marquee-item"><span class="dot">●</span> Content Optimization</div>
+      <div class="marquee-item"><span class="dot">●</span> Google Analytics</div>
+      <div class="marquee-item"><span class="dot">●</span> Campaign Execution</div>
+      <div class="marquee-item"><span class="dot">●</span> Photography</div>
+      <div class="marquee-item"><span class="dot">●</span> Videography</div>
+      <div class="marquee-item"><span class="dot">●</span> Brand Storytelling</div>
+      <div class="marquee-item"><span class="dot">●</span> Market Research</div>
+      <!-- duplicated for seamless loop -->
+      <div class="marquee-item"><span class="dot">●</span> SEO</div>
+      <div class="marquee-item"><span class="dot">●</span> Social Media Marketing</div>
+      <div class="marquee-item"><span class="dot">●</span> Content Optimization</div>
+      <div class="marquee-item"><span class="dot">●</span> Google Analytics</div>
+      <div class="marquee-item"><span class="dot">●</span> Campaign Execution</div>
+      <div class="marquee-item"><span class="dot">●</span> Photography</div>
+      <div class="marquee-item"><span class="dot">●</span> Videography</div>
+      <div class="marquee-item"><span class="dot">●</span> Brand Storytelling</div>
+      <div class="marquee-item"><span class="dot">●</span> Market Research</div>
+    </div>
+  </div>
+
+  <!-- ============================= ABOUT ============================= -->
+  <section class="section" id="about" data-reveal>
+    <div class="wrap about-body">
+      <div class="about-copy">
+        <div class="eyebrow">/ About</div>
+        <h2 style="font-family:var(--font-display); font-weight:500; font-size:clamp(30px,4vw,44px); margin-top:16px; margin-bottom:26px; letter-spacing:-0.01em;">Hey, I'm Liwin.</h2>
+        <p>I'm a <strong>digital marketer, photographer, and videographer</strong> based in Thrissur, Kerala, with a genuine obsession for the space where marketing strategy meets creative design.</p>
+        <p>My foundation is in <strong>digital marketing execution</strong> — SEO, content optimization, social media marketing, and performance analysis — sharpened through hands-on training and international exposure through an internship with <strong>EPIC Ventures, Dubai</strong>.</p>
+        <p>I care about brands that look as good as they perform. Every campaign I run is grounded in market research and measured against real results; every frame I shoot is composed to hold attention and support the story a brand is trying to tell.</p>
+      </div>
+      <dl class="fact-list">
+        <div class="fact-item">
+          <dt>Location</dt>
+          <dd>Thrissur, Kerala, India</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Focus</dt>
+          <dd>Digital marketing, brand strategy, and visual storytelling</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Trained At</dt>
+          <dd>EPIC Ventures, Dubai — international internship</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Currently</dt>
+          <dd>Open to junior / executive digital marketing roles and freelance branding projects</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============================= SERVICES ============================= -->
+  <section class="section section-on-paper" id="services">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="eyebrow">/ Services</div>
+          <h2>Marketing that performs.<br>Visuals that hold attention.</h2>
+        </div>
+        <p class="head-note">A working set of skills built for brands that need both strategy and craft — from the campaign plan to the finished frame.</p>
+      </div>
+
+      <div class="services-grid" data-reveal>
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3>Digital Marketing Strategy</h3>
+          <div class="service-tags">
+            <span>Campaign Execution</span>
+            <span>Market Research</span>
+            <span>Growth Planning</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3>SEO &amp; Content Optimization</h3>
+          <div class="service-tags">
+            <span>Keyword Research</span>
+            <span>On-Page SEO</span>
+            <span>Content That Ranks</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3>Social Media Marketing</h3>
+          <div class="service-tags">
+            <span>Content Calendars</span>
+            <span>Community Growth</span>
+            <span>Organic &amp; Paid</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-num">04</span>
+          <h3>Performance Analysis</h3>
+          <div class="service-tags">
+            <span>Google Analytics</span>
+            <span>Reporting</span>
+            <span>Data-Backed Decisions</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-num">05</span>
+          <h3>Photography</h3>
+          <div class="service-tags">
+            <span>Brand Photography</span>
+            <span>Product Shoots</span>
+            <span>Visual Identity</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-num">06</span>
+          <h3>Videography</h3>
+          <div class="service-tags">
+            <span>Reels &amp; Short-Form</span>
+            <span>Brand Films</span>
+            <span>Story-Driven Edits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= APPROACH ============================= -->
+  <section class="section" id="approach">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="eyebrow">/ Approach</div>
+          <h2>How a project moves<br>from brief to results.</h2>
+        </div>
+        <p class="head-note">The same five stages, every time — because consistency is what makes a campaign measurable.</p>
+      </div>
+
+      <div class="approach-list" data-reveal>
+        <div class="approach-item">
+          <div class="approach-num">01</div>
+          <div>
+            <h3>Research</h3>
+            <p>Understand the brand, the audience, and the market before a single asset gets made.</p>
+          </div>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">02</div>
+          <div>
+            <h3>Strategy</h3>
+            <p>Build a plan around one clear goal — visibility, engagement, or lead generation — not all three at once.</p>
+          </div>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">03</div>
+          <div>
+            <h3>Create</h3>
+            <p>Shoot, edit, and write content that fits the strategy and sounds like the brand, not like a template.</p>
+          </div>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">04</div>
+          <div>
+            <h3>Launch</h3>
+            <p>Publish and promote across the right channels, timed to when the audience is actually paying attention.</p>
+          </div>
+        </div>
+        <div class="approach-item">
+          <div class="approach-num">05</div>
+          <div>
+            <h3>Analyze</h3>
+            <p>Track performance in Google Analytics and refine whatever isn't pulling its weight.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= EXPERIENCE ============================= -->
+  <section class="section section-on-paper" id="experience">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="eyebrow">/ Experience &amp; Education</div>
+          <h2>Trained on the ground,<br>not just in theory.</h2>
+        </div>
+        <p class="head-note">Practical, campaign-level experience — built through structured training and a real international placement.</p>
+      </div>
+
+      <div class="exp-list" data-reveal>
+        <div class="exp-item">
+          <div>
+            <span class="exp-tag">Internship</span>
+            <h3>Digital Marketing Intern</h3>
+            <div class="exp-org">EPIC Ventures — Dubai, UAE</div>
+          </div>
+          <p class="exp-desc">Gained hands-on, international exposure executing digital marketing campaigns in a fast-paced agency environment — applying SEO, social media marketing, and market research to real client objectives, and translating results into performance reports.</p>
+        </div>
+        <div class="exp-item">
+          <div>
+            <span class="exp-tag">Training</span>
+            <h3>Advanced Digital Marketing Program</h3>
+            <div class="exp-org">Digital Marketing Executive Training</div>
+          </div>
+          <p class="exp-desc">Trained across the full digital marketing stack — SEO, content optimization, social media marketing, campaign execution, and performance analysis — with a focus on improving visibility, engagement, and lead generation using Google Analytics and structured market research.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SKILLS ============================= -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="eyebrow">/ Skills</div>
+          <h2>The toolkit behind<br>every campaign.</h2>
+        </div>
+        <p class="head-note">Marketing skills paired with the analytics and creative craft to back them up.</p>
+      </div>
+
+      <div class="skills-grid" data-reveal>
+        <div class="skill-group">
+          <h3>Marketing</h3>
+          <div class="pill-row">
+            <span class="pill">SEO</span>
+            <span class="pill">Content Optimization</span>
+            <span class="pill">Social Media Marketing</span>
+            <span class="pill">Campaign Execution</span>
+            <span class="pill">Market Research</span>
+            <span class="pill">Brand Storytelling</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Analytics</h3>
+          <div class="pill-row">
+            <span class="pill">Google Analytics</span>
+            <span class="pill">Performance Analysis</span>
+            <span class="pill">Reporting</span>
+            <span class="pill">Lead Generation</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Creative</h3>
+          <div class="pill-row">
+            <span class="pill">Photography</span>
+            <span class="pill">Videography</span>
+            <span class="pill">Visual Content Creation</span>
+            <span class="pill">Brand Storytelling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CONTACT ============================= -->
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-intro" data-reveal>
+        <div class="eyebrow">/ Contact</div>
+        <h2 style="margin-top:16px;">Let's talk.</h2>
+        <p>Looking for a freelance photographer or videographer for your brand? Or hiring for a digital marketing role? I'd love to hear about it — fill in the form or reach out directly.</p>
+        <div class="contact-direct">
+          <a href="mailto:liwindavisthattil@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            liwindavisthattil@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/liwin-davis" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M12 11c0-1.1.9-2 2-2s2 .9 2 2v5"/></svg>
+            LinkedIn — /in/liwin-davis
+          </a>
+          <a href="#top" style="border-bottom:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-9.5-10A5.5 5.5 0 0112 5a5.5 5.5 0 019.5 6c-2.5 3.8-9.5 10-9.5 10z"/></svg>
+            Thrissur, Kerala, India
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" data-reveal novalidate>
+        <div class="form-field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-field">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@company.com" required>
+        </div>
+        <div class="form-field">
+          <label for="cf-message">Your Project</label>
+          <textarea id="cf-message" name="message" rows="4" placeholder="Tell me a bit about the role or project" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; border-radius:6px;">Send Message</button>
+        <p class="form-note" id="formNote">Submitting opens your email app with this message pre-filled, addressed to liwindavisthattil@gmail.com.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <h2>Building brands with clarity and craft.</h2>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:liwindavisthattil@gmail.com">liwindavisthattil@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/liwin-davis" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" style="cursor:default;">Thrissur, Kerala, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-word">LIWIN DAVIS</div>
+      <div class="footer-copy">© 2026 Liwin Davis. All rights reserved.</div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/liwin-davis" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:liwindavisthattil@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  (function(){
+    var toggle = document.getElementById('navToggle');
+    var links = document.getElementById('navLinks');
+    toggle.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+
+  // Scroll reveal
+  (function(){
+    var items = document.querySelectorAll('[data-reveal]');
+    if(!('IntersectionObserver' in window)){
+      items.forEach(function(el){ el.classList.add('in-view'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function(el){ io.observe(el); });
+  })();
+
+  // Contact form -> mailto handoff
+  (function(){
+    var form = document.getElementById('contactForm');
+    var note = document.getElementById('formNote');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('cf-name').value.trim();
+      var email = document.getElementById('cf-email').value.trim();
+      var message = document.getElementById('cf-message').value.trim();
+
+      if(!name || !email || !message){
+        note.textContent = 'Please fill in every field before sending.';
+        note.classList.remove('success');
+        return;
+      }
+
+      var subject = encodeURIComponent('Project inquiry from ' + name);
+      var body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+      window.location.href = 'mailto:liwindavisthattil@gmail.com?subject=' + subject + '&body=' + body;
+
+      note.textContent = 'Your email app should now be open with the message ready to send.';
+      note.classList.add('success');
+      form.reset();
+    });
+  })();
+</script>
+
+</body>
+</html>
